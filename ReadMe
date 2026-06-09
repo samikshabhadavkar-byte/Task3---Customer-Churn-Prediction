@@ -1,0 +1,34 @@
+# Customer Churn Prediction
+#InternID:- CITS1097
+## Project Overview
+
+This project predicts whether a telecom customer is likely to leave the company.
+
+## Technologies Used
+
+- Python
+- Pandas
+- Scikit-Learn
+- Flask
+- Joblib
+
+## Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. EDA
+4. Model Training
+5. Evaluation
+6. Deployment
+
+## Model
+
+Random Forest Classifier
+
+## Run Project
+
+pip install -r requirements.txt
+
+python train_model.py
+
+python app.py
